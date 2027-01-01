@@ -1,10 +1,9 @@
 Use Playwright CLI tools (shell commands) to test https://www.saucedemo.com page.
 
 1. Login with username - standard_user and password - secret_sauce
-2. Add "Sauce Labs Backback" to the cart.
-3. Navigate to the cart and perform checkout. 
-4. Use the following details: FN - Jebu, LN: Daitya, Zip - 84104
-5. Click finish.
-6. Click menu item and logout.
+2. Add all six products to the cart and perform checkout in an order that was added to the cart.
+3. Use the following details: FN - Jebu, LN: Daitya, Zip - 84104
+4. click menu item and select reet app state.
+5. Logout from the application.
 
 Report pass or fail for each step.
