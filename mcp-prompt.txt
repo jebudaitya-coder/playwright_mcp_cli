@@ -1,4 +1,5 @@
 Use Playwright MCP to test https://www.saucedemo.com page.
+
 1. Login with username - standard_user and password - secret_sauce
 2. Add "Sauce Labs Backback" to the cart.
 3. Navigate to the cart and perform checkout. 
