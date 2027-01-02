@@ -1,0 +1,9 @@
+Use Playwright CLI tools (shell commands) to test https://www.saucedemo.com page.
+
+1. Try logging into these usernames with the password "secret_sauce" capture the end result in one line: 
+    standard_user
+    locked_out_user
+    problem_user
+    performance_glitch_user
+    error_user
+    visual_user
